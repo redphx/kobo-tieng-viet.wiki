@@ -26,11 +26,17 @@ Nếu muốn làm thủ công bạn có thể làm theo hướng dẫn bên dư�
     ```
     Lưu và đóng file. Việc này sẽ cho phép truy cập tính năng Dropbox từ menu của NickelMenu.   
 4. Mở file `.kobo/Kobo/Kobo eReader.conf` trên Notepad
-    - Tìm dòng `dropbox_link_account_poll=`, thay cả dòng đó bằng `dropbox_link_account_poll=https://authorize.kobo.com/linkcloudstorage/provider/dropbox`  
-    - Tìm dòng `kobo_dropbox_link_account_enabled=False`, thay cả dòng đó bằng `kobo_dropbox_link_account_enabled=True`  
+    - Tìm dòng `dropbox_link_account_poll=`, thay cả dòng đó bằng  
+      ```
+      dropbox_link_account_poll=https://authorize.kobo.com/linkcloudstorage/provider/dropbox
+      ```  
+    - Tìm dòng `kobo_dropbox_link_account_enabled=False`, thay cả dòng đó bằng  
+      ```
+      kobo_dropbox_link_account_enabled=True
+      ```  
     - Lưu và đóng file.  
-    
-    > <img width="956" height="244" alt="image" src="https://github.com/user-attachments/assets/b95ca6ab-7f22-47d8-998a-cb0d8780c28b" />
+    <br>
+    <img width="956" height="244" alt="image" src="https://github.com/user-attachments/assets/b95ca6ab-7f22-47d8-998a-cb0d8780c28b" />
 5. Ngắt kết nối Kobo với máy tính bằng tính năng `tháo/eject USB`
 
 Nếu làm đúng, bạn sẽ thấy trong NickelMenu có thêm mục `Dropbox`. Nhấn vào, làm theo hướng dẫn để kết nối Dropbox là xong.  
